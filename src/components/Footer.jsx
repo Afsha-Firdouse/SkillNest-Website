@@ -1,6 +1,5 @@
 import React from 'react';
 import { Facebook, Twitter, Instagram } from 'lucide-react';
-import '../components/pages/colors.css';
 import './Footer.css';
 
 const Footer = ({ setCurrentPage }) => (
