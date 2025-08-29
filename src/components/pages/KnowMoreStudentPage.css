@@ -1,0 +1,175 @@
+.know-container {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.know-section {
+  max-width: 1200px;
+  width: 100%;
+}
+
+.know-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.know-back-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  color: #14B8A6;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.know-title {
+  font-size: 45px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 10px;
+  padding: 15px;
+}
+
+.know-text {
+  color: #374151;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.hero-buttons, .transform-buttons {
+  display: flex;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.btn {
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-primary {
+  background: #14B8A6;
+  color: white;
+  border: none;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-secondary {
+  background: white;
+  border: 2px solid #14B8A6;
+  color: #14B8A6;
+}
+
+.btn-secondary:hover {
+  background: #f9fafb;
+}
+
+.benefits-section {
+  margin-top: 40px;
+}
+
+.benefits-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #0f172a;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.benefit-card {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.icon-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.benefit-icon {
+  width: 48px;
+  height: 48px;
+  color: #14B8A6;
+}
+
+.career-outcomes {
+  margin-top: 50px;
+  padding: 30px;
+  background: #f9fafb;
+  border-radius: 12px;
+}
+
+.outcomes-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #0f172a;
+}
+
+.outcomes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.outcome-card {
+  text-align: center;
+  padding: 20px;
+}
+
+.outcome-icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 12px;
+  color: #14B8A6;
+}
+
+.transform-section {
+  margin-top: 50px;
+  padding: 40px;
+  text-align: center;
+  background: #fff;
+}
+
+.transform-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #0f172a;
+}
+
+.transform-text {
+  color: #374151;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+.benefit-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+.text{
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 18px;
+}

@@ -1,0 +1,68 @@
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 34px;
+  cursor: pointer;
+  animation: fade-in-down 0.6s ease;
+}
+
+.brand-icon {
+  width: 32px;
+  height: 32px;
+  color: #14B8A6;
+}
+
+.brand-text {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.nav-links {
+    margin-right: 0px;
+  display: flex;
+  gap: 32px;
+}
+
+.nav-item {
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 500;
+  color: #4b5563;
+  transition: all 0.3s ease;
+}
+
+.nav-item:hover {
+  color: #14B8A6;
+}
+
+.nav-item.active {
+  color: #14B8A6;
+}
+
+@keyframes fade-in-down {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.brand:hover{
+  transform: scale(1.1);
+}

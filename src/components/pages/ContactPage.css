@@ -1,0 +1,147 @@
+.contact-container {
+  padding: 40px;
+  background: #f9fafb;
+  min-height: 100vh;
+}
+
+.contact-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #14B8A6;
+  margin-bottom: 32px;
+  margin-top: 25px;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 32px;
+}
+
+.contact-info .info-box {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  margin-bottom: 16px;
+}
+
+.contact-info .info-box h3 {
+  font-size: 1.25rem;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.contact-form-wrapper {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.form-heading {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.contact-form label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #374151;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #14B8A6;
+  box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.3);
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+}
+
+.form-row div {
+  flex: 1;
+}
+
+.form-button-wrapper {
+  text-align: center; 
+}
+
+.form-button {
+  background: #14B8A6;
+  color: white;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.form-button:hover {
+  transform: scale(1.05);
+}
+
+
+.faq-section {
+  margin-top: 60px;
+}
+
+.faq-title {
+  text-align: center;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1e1e1e;
+  margin-bottom: 24px;
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.faq-box {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.faq-box h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.info-box,
+.contact-form-wrapper,
+.faq-box {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.info-box:hover,
+.contact-form-wrapper:hover,
+.faq-box:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
